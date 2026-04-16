@@ -1,7 +1,7 @@
 
 
 ![packymanpage](https://user-images.githubusercontent.com/78001774/236713834-65ce017f-bbcd-4d8e-95ed-4ff8aab8cfd7.png)
-🔭 I’m currently experimenting with integrating Markov chains,Astar, and machine learning into my Packyman game to help ghosts chase down the players. On a profesional note, i am working on creating IoT hardware and systems to connect the data smart contracts to maintain records on physical assets <br>
+🔭 I’m currently vuilding a web3 app for prediction markets using Chainlink CRE and Gemini AI on the Sepolia Network for testing and using a Native Token. We have been approved to deploy to mainnet, although we are still building out additional details and usages on the contracts and UI/UX. I continue to learn more on interacting with IoT hardware and systems to connect the data smart contracts to maintain records of physical assets <br>
 
 🌱 I’m currently learning IoT/Smart Contract integration
 
